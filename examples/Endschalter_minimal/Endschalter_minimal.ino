@@ -8,12 +8,12 @@ bool endschalterStatus = HIGH;
 void setup() {
     // wir warten 1 sekunde bis der Computer so weit ist..
     delay(1000);
-    // initialisiere die Seriale schnittstelle
+    // initialisiere die serielle Schnittstelle
     Serial.begin(115200);
     // und zeigen was gerade auf dem Arduino *läuft*..
     Serial.println("Make Your School Beispiel Sketch: Endschalter_minimal.ino");
 
-    // wir nutzen den im Arduino eingebauten PULLUP wiederstand.
+    // wir nutzen den im Arduino eingebauten PULLUP Widerstand.
     // dadurch invertiert sich die abfragelogik unten.
     pinMode(endschalterPin, INPUT_PULLUP);
 }
