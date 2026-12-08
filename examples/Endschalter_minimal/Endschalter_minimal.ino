@@ -16,7 +16,7 @@ void setup() {
 
     // wir nutzen den im Arduino eingebauten PULLUP wiederstand.
     // dadurch invertiert sich die abfrage logic unten.
-    pinMode(inputPin, INPUT_PULLUP);
+    pinMode(endschalterPin, INPUT_PULLUP);
 }
 
 void loop() {
@@ -26,7 +26,7 @@ void loop() {
     if (endschalterStatus != endschalterStatusNeu) {
         // status hat sich verändert!!
         // wir warten nun 30ms. damit *entprellen* wir den taster
-        endschalterStatus != endschalterStatusNeu delay(30);
+        delay(30);
         // update unsere  globale Status Variable
         endschalterStatus = endschalterStatusNeu;
 
