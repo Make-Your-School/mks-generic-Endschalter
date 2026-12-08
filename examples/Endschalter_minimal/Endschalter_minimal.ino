@@ -3,19 +3,18 @@
 // verbinde den Anschluss `NO` des Schalters mit dem PIN 2 des Arduino
 
 const int endschalterPin = 2;
-bool endschalterStatus = false;
+bool endschalterStatus = HIGH;
 
 void setup() {
     // wir warten 1 sekunde bis der Computer so weit ist..
     delay(1000);
-    // initialiseiren die Seriale schnittstelle (die Text-Ausgabe-Verbindung zum
-    // Computer)
+    // initialisiere die Seriale schnittstelle
     Serial.begin(115200);
     // und zeigen was gerade auf dem Arduino *läuft*..
     Serial.println("Make Your School Beispiel Sketch: Endschalter_minimal.ino");
 
     // wir nutzen den im Arduino eingebauten PULLUP wiederstand.
-    // dadurch invertiert sich die abfrage logic unten.
+    // dadurch invertiert sich die abfragelogik unten.
     pinMode(endschalterPin, INPUT_PULLUP);
 }
 
