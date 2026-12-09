@@ -1,5 +1,6 @@
 // ein einfaches Beispiel für einen Endschalter.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-generic-Endschalter
 
 // Pin, an dem der Endschalter angeschlossen ist
 const int endschalterPin = 2;
