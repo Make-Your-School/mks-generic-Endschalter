@@ -19,7 +19,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Endschalter_minimal.ino");
+    Serial.println("Endschalter-minimal.ino");
 
     // wir nutzen den im Arduino eingebauten Pull-up Widerstand.
     // dadurch ist die Logik umgedreht: LOW bedeutet gedrückt
